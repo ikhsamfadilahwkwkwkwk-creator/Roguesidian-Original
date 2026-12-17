@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Roguesidian</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Roguesidian">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+<link rel="shortcut icon" href="assets/icons/favicon.ico">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<button id="btn-pause" class="pixbtn" hidden aria-label="Pause"><i></i><i></i></button>
+<div id="safeprobe" aria-hidden="true"></div>
+
+<!-- PREP (hub between runs): the canvas behind is the Castle Courtyard; rooms slide over it -->
+<section id="prep" class="screen" hidden>
+  <header class="bar1">
+    <nav id="stage-tabs" class="tabs"></nav>
+    <div id="p-info"></div>
+    <div class="cur"><img src="assets/ui/currency/crown_3x.png" alt=""><b id="p-crowns">0</b><img src="assets/ui/currency/coin_3x.png" alt=""><b id="p-coins">0</b><img src="assets/ui/currency/shard_3x.png" alt=""><b id="p-shards">0</b><span id="p-sig" hidden><i class="ic s16" style="background-image:url(assets/rs/props/sigil.png)"></i><b id="p-sigils">0</b></span></div>
+    <button id="btn-settings" class="ibtn" aria-label="Settings"><i class="ic" style="background-image:url(assets/rs/ui/icons/icon_settings_24.png)"></i></button>
+  </header>
+  <div id="elrow"></div>
+  <div id="eltip" class="frame" hidden></div>
+  <aside id="sidecol">
+    <button id="btn-hoard" class="ibtn" aria-label="The Hoard"><i class="ic" style="background-image:url(assets/rs/ui/icons/icon_hoard_24.png)"></i><span>HOARD</span></button>
+    <button id="btn-bestiary" class="ibtn" aria-label="Bestiary"><i class="ic" style="background-image:url(assets/rs/ui/icons/icon_bestiary_24.png)"></i><span>BESTIARY</span></button>
+  </aside>
+  <footer class="actions">
+    <i class="torch l"></i>
+    <button id="btn-slots" class="btn hb"><i class="ic" style="background-image:url(assets/rs/ui/icons/crest_sword_24.png)"></i><span>SLOTS</span></button>
+    <button id="btn-skills" class="btn hb"><i class="ic" style="background-image:url(assets/rs/ui/icons/crest_grimoire_24.png)"></i><span>SKILLS</span></button>
+    <button id="btn-shop" class="btn hb" data-room="shop"><i class="ic" style="background-image:url(assets/rs/ui/icons/icon_shop_24.png)"></i><span>SHOP</span></button>
+    <button id="btn-smith" class="btn hb" data-room="smith"><i class="ic" style="background-image:url(assets/rs/ui/icons/icon_blacksmith_24.png)"></i><span>SMITH</span></button>
+    <button id="btn-king" class="btn hb" data-room="king"><i class="ic" style="background-image:url(assets/rs/ui/icons/icon_king_24.png)"></i><span>KING</span></button>
+    <button id="btn-start" class="cta" aria-label="Start run">START RUN</button>
+    <i class="torch r"></i>
+  </footer>
+  <div id="by">BY IKHSAN FADILAH</div>
+</section>
+
+<!-- SLOTS -->
+<section id="slots" class="panel" hidden>
+  <header class="hdr"><div class="bnr"><b id="sl-title">SLOTS</b></div><span class="sp"></span><span class="cur2"><img src="assets/ui/currency/shard_3x.png" alt=""><b id="sl-shards">0</b><span id="sl-sig" hidden><i class="ic s16" style="background-image:url(assets/rs/props/sigil.png)"></i><b id="sl-sigils">0</b></span></span><button class="btn sm" id="btn-myth" data-act="myth" hidden>MYTHICAL</button><button class="btn sm" data-act="merge">MERGE x3</button><button class="btn sm" id="sl-salv" data-act="salvmode">SALVAGE</button><button class="btn sm x" data-act="close">X</button></header>
+  <div class="slbody">
+    <div class="slleft">
+      <div id="sl-slots"></div>
+      <div id="sl-inspect" class="frame thin"></div>
+    </div>
+    <div class="slright">
+      <div id="sl-filters"></div>
+      <div id="sl-grid"></div>
+      <div id="sl-salvbar" class="frame thin" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="panel" hidden>
+  <header class="hdr"><div class="bnr"><b>SKILLS</b></div><span class="sp"></span><span class="cur2"><img src="assets/ui/currency/crown_3x.png" alt=""><b id="sk-crowns">0</b><img src="assets/ui/currency/coin_3x.png" alt=""><b id="sk-coins">0</b></span><button class="btn sm" data-act="center">CENTER</button><button class="btn sm x" data-act="close">X</button></header>
+  <canvas id="tree"></canvas>
+  <footer id="sk-detail" class="frame thin"></footer>
+</section>
+
+<!-- MYTHICAL ASCENSION (hidden until the first Mythical soldier is obtained) -->
+<section id="myth" class="panel" hidden>
+  <header class="hdr"><div class="bnr"><b>MYTHICAL</b></div><span class="sp"></span><span class="cur2"><i class="ic s16" style="background-image:url(assets/rs/props/sigil.png)"></i><b id="mt-sigils">0</b></span><button class="btn sm x" data-act="close">X</button></header>
+  <div id="mt-list"></div>
+</section>
+
+<!-- THE HOARD: pedestals for all 210 soldiers + boss trophies -->
+<section id="hoard" class="panel" hidden>
+  <header class="hdr"><div class="bnr"><b>THE HOARD</b></div><span class="sp"></span><button class="btn sm x" data-act="close">X</button></header>
+  <div id="hd-top" class="hoardtop"></div>
+  <div class="scroll"><div id="hd-trophies" class="trophies"></div><div id="hd-filters" class="row"></div><div id="hd-grid" class="pedgrid"></div></div>
+</section>
+
+<!-- BESTIARY -->
+<section id="bestiary" class="panel" hidden>
+  <header class="hdr"><div class="bnr"><b>BESTIARY</b></div><span class="sp"></span><button class="btn sm x" data-act="close">X</button></header>
+  <div id="bs-top" class="bt"></div>
+  <div class="scroll"><div id="bs-grid" class="bestgrid"></div></div>
+</section>
+
+<!-- SETTINGS -->
+<section id="settings" class="panel" hidden style="z-index:40">
+  <header class="hdr"><div class="bnr"><b>SETTINGS</b></div><span class="sp"></span><button class="btn sm x" data-act="close">X</button></header>
+  <div class="scroll">
+    <div class="setsec">AUDIO</div>
+    <div class="setrow plate"><span>SOUND<small>MASTER SWITCH</small></span><button class="btn sm tog" id="st-snd" data-set="sound"></button></div>
+    <div class="setrow plate"><span>MUSIC<small>DARK CHIPTUNE THEMES</small></span><button class="btn sm tog" id="st-mus" data-set="music"></button></div>
+    <div class="setrow plate"><span>SFX<small>HITS, COINS, FORGE</small></span><button class="btn sm tog" id="st-sfx" data-set="sfx"></button></div>
+    <div class="setsec">CONTROLS</div>
+    <div class="setrow plate"><span>TOUCH AIMING<small>OFFSET: CIRCLE FLOATS ABOVE YOUR FINGER. DIRECT: UNDER IT.</small></span><button class="btn sm tog" id="st-touch" data-set="touch"></button></div>
+    <div class="setrow plate"><span>SCREEN SHAKE</span><button class="btn sm tog" id="st-shk" data-set="shake"></button></div>
+    <div class="setsec">SAVE DATA</div>
+    <div class="plate" style="padding:4px"><textarea id="set-save" spellcheck="false" placeholder="EXPORT MAKES A BACKUP CODE HERE. PASTE A CODE HERE TO IMPORT."></textarea>
+      <div class="mrow"><button class="btn sm" data-act="sv-export">EXPORT</button><button class="btn sm" data-act="sv-copy">COPY</button><button class="btn sm" data-act="sv-paste">PASTE</button><button class="btn sm go" data-act="sv-import">IMPORT</button></div><div id="set-msg" class="msg"></div></div>
+    <div class="setsec" style="color:#ff8a98">DANGER ZONE</div>
+    <div class="setrow plate" style="flex-wrap:wrap"><span>RESET SAVE<small>ERASES EVERYTHING. TYPE RESET, OR HOLD THE BUTTON FOR 3 SECONDS.</small></span>
+      <div style="display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><input id="rst-in" maxlength="5" autocomplete="off" autocapitalize="characters" placeholder="RESET"><button class="btn sm warn" id="rst-type" data-act="rst-type" disabled>RESET</button><button class="btn sm warn holdbtn" id="rst-hold"><i class="fill"></i><span>HOLD 3s</span></button></div></div>
+    <div class="msg" id="rst-msg"></div>
+  </div>
+</section>
+
+<!-- ILLUSTRATED HUB ROOM (Shop alcove / Forge & Anvil / Royal Throne Room); content is built by rooms.js -->
+<section id="room" class="from-r" hidden>
+  <div class="rbg"></div><div class="rvig"></div>
+  <div id="rm-fx"></div><div id="rm-king" hidden></div>
+  <div class="rtop"><div id="rm-title" class="bnr s15"><b></b></div><div class="rcur"><img src="assets/ui/currency/crown_3x.png" alt=""><b id="rm-crowns">0</b><img src="assets/ui/currency/coin_3x.png" alt=""><b id="rm-coins">0</b><img src="assets/ui/currency/shard_3x.png" alt=""><b id="rm-shards">0</b></div><button class="btn sm" data-act="roomclose">BACK</button></div>
+  <div id="rm-panel" class="rpanel frame R"></div>
+</section>
+
+<!-- ITEM REVEAL (soldier / accessory / gem shown after a shop purchase or a merge) -->
+<section id="recruit" class="modal" hidden>
+  <div class="mbox frame">
+    <div id="rc-card"></div>
+    <div id="rc-info"></div>
+    <div class="mrow"><button class="btn" data-act="close">CLOSE</button></div>
+  </div>
+</section>
+
+<!-- PAUSE -->
+<section id="pause" class="modal" hidden>
+  <div class="mbox frame">
+    <div class="bnr s15"><b>PAUSED</b></div>
+    <div class="mrow col">
+      <button class="btn" data-act="resume">RESUME</button>
+      <button class="btn" data-act="pz-settings">SETTINGS</button>
+      <button class="btn warn" data-act="retreat">RETREAT</button>
+    </div>
+  </div>
+</section>
+
+<!-- SIEGE DECREE / FATE ROLL -->
+<section id="fate" class="modal" hidden>
+  <div class="mbox wide frame">
+    <h2 id="ft-title">WAVE CLEARED</h2>
+    <div id="ft-banner" class="decree"><span class="dk" id="ft-kind">SIEGE DECREE</span><div class="bnr s2"><b id="ft-name">...</b></div><span class="dd" id="ft-desc"></span><span class="dr" id="ft-reward"></span></div>
+    <div class="mrow"><button class="btn go" id="ft-go" data-act="fate" disabled>ROLLING...</button></div>
+  </div>
+</section>
+
+<!-- RESULT + END-OF-RUN MVP RECAP -->
+<section id="result" class="modal" hidden>
+  <div class="mbox wide frame">
+    <div class="bnr s2" id="rs-bnr"><b id="rs-title">DEFEAT</b></div>
+    <div id="rs-body"></div>
+    <div class="mrow"><button class="btn go" data-act="again">RUN AGAIN</button><button class="btn" data-act="menu">MENU</button></div>
+  </div>
+</section>
+
+<!-- GENERIC CONFIRM -->
+<section id="confirm" class="modal" hidden style="z-index:60">
+  <div class="mbox frame">
+    <h2 id="cf-title">CONFIRM</h2><div id="cf-body" style="font-size:11px;line-height:1.5"></div>
+    <div class="mrow"><button class="btn go" data-act="cf-yes">YES</button><button class="btn" data-act="cf-no">CANCEL</button></div>
+  </div>
+</section>
+
+<!-- LOADING: flickering torches + citadel silhouette -->
+<div id="boot">
+  <div class="scene">
+    <i class="torch l"></i><div class="silh"></div><i class="torch r"></i>
+    <i class="ember e1"></i><i class="ember e2"></i><i class="ember e3"></i>
+  </div>
+  <h1>ROGUESIDIAN</h1>
+  <div id="boot-bar"><i></i></div>
+  <p id="boot-tip">LOADING THE CITADEL...</p>
+</div>
+
+<script src="src/util.js"></script>
+<script src="src/roster_data.js"></script>
+<script src="src/assetlist.js"></script>
+<script src="src/castle_data.js"></script>
+<script src="src/data.js"></script>
+<script src="src/meta.js"></script>
+<script src="src/save.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/assets.js"></script>
+<script src="src/battle.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/skilltree.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/rooms.js"></script>
+<script src="src/panels.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>

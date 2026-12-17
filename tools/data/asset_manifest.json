@@ -1,0 +1,1315 @@
+{
+ "game": "Roguesidian",
+ "assets": [
+  {
+   "id": "soldiers",
+   "group": "soldiers_sheet",
+   "file_1x": "assets/rs/units/soldiers.png",
+   "frame_size": {
+    "w": 16,
+    "h": 3360
+   },
+   "frames": 4,
+   "frame_order": [
+    "idle",
+    "step",
+    "attack",
+    "cast"
+   ],
+   "rows": 210,
+   "row_h": 16
+  },
+  {
+   "id": "castle_1",
+   "group": "castles",
+   "file_1x": "assets/rs/castle/castle_1.png",
+   "frame_size": {
+    "w": 72,
+    "h": 68
+   },
+   "frames": 2,
+   "frame_order": [
+    "torch_banner_a",
+    "torch_banner_b"
+   ]
+  },
+  {
+   "id": "castle_2",
+   "group": "castles",
+   "file_1x": "assets/rs/castle/castle_2.png",
+   "frame_size": {
+    "w": 72,
+    "h": 68
+   },
+   "frames": 2,
+   "frame_order": [
+    "torch_banner_a",
+    "torch_banner_b"
+   ]
+  },
+  {
+   "id": "castle_3",
+   "group": "castles",
+   "file_1x": "assets/rs/castle/castle_3.png",
+   "frame_size": {
+    "w": 72,
+    "h": 68
+   },
+   "frames": 2,
+   "frame_order": [
+    "torch_banner_a",
+    "torch_banner_b"
+   ]
+  },
+  {
+   "id": "crypt_a",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/crypt_a.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "crypt_b",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/crypt_b.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "crypt_elite_blade",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/crypt_elite_blade.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "crypt_elite_caster",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/crypt_elite_caster.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "crypt_corpse",
+   "group": "corpses",
+   "file_1x": "assets/rs/enemies/crypt_corpse.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 1
+  },
+  {
+   "id": "belfry_a",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/belfry_a.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "belfry_b",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/belfry_b.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "belfry_elite_blade",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/belfry_elite_blade.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "belfry_elite_caster",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/belfry_elite_caster.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "belfry_corpse",
+   "group": "corpses",
+   "file_1x": "assets/rs/enemies/belfry_corpse.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 1
+  },
+  {
+   "id": "ossuary_a",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/ossuary_a.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "ossuary_b",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/ossuary_b.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "ossuary_elite_blade",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/ossuary_elite_blade.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "ossuary_elite_caster",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/ossuary_elite_caster.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "ossuary_corpse",
+   "group": "corpses",
+   "file_1x": "assets/rs/enemies/ossuary_corpse.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 1
+  },
+  {
+   "id": "nave_a",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/nave_a.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "nave_b",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/nave_b.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "nave_elite_blade",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/nave_elite_blade.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "nave_elite_caster",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/nave_elite_caster.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "nave_corpse",
+   "group": "corpses",
+   "file_1x": "assets/rs/enemies/nave_corpse.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 1
+  },
+  {
+   "id": "reliquary_a",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/reliquary_a.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "reliquary_b",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/reliquary_b.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "reliquary_elite_blade",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/reliquary_elite_blade.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "reliquary_elite_caster",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/reliquary_elite_caster.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "reliquary_corpse",
+   "group": "corpses",
+   "file_1x": "assets/rs/enemies/reliquary_corpse.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 1
+  },
+  {
+   "id": "vault_a",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/vault_a.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "vault_b",
+   "group": "enemies_normal",
+   "file_1x": "assets/rs/enemies/vault_b.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "vault_elite_blade",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/vault_elite_blade.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "vault_elite_caster",
+   "group": "enemies_elite",
+   "file_1x": "assets/rs/enemies/vault_elite_caster.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "vault_corpse",
+   "group": "corpses",
+   "file_1x": "assets/rs/enemies/vault_corpse.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 1
+  },
+  {
+   "id": "carrier",
+   "group": "enemies_special",
+   "file_1x": "assets/rs/enemies/carrier.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "mimic",
+   "group": "enemies_special",
+   "file_1x": "assets/rs/enemies/mimic.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2
+  },
+  {
+   "id": "crypt",
+   "group": "bosses",
+   "file_1x": "assets/rs/bosses/crypt.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 3,
+   "frame_order": [
+    "idle",
+    "walk_slam",
+    "enraged_telegraph"
+   ]
+  },
+  {
+   "id": "belfry",
+   "group": "bosses",
+   "file_1x": "assets/rs/bosses/belfry.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 3,
+   "frame_order": [
+    "idle",
+    "walk_slam",
+    "enraged_telegraph"
+   ]
+  },
+  {
+   "id": "ossuary",
+   "group": "bosses",
+   "file_1x": "assets/rs/bosses/ossuary.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 3,
+   "frame_order": [
+    "idle",
+    "walk_slam",
+    "enraged_telegraph"
+   ]
+  },
+  {
+   "id": "nave",
+   "group": "bosses",
+   "file_1x": "assets/rs/bosses/nave.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 3,
+   "frame_order": [
+    "idle",
+    "walk_slam",
+    "enraged_telegraph"
+   ]
+  },
+  {
+   "id": "reliquary",
+   "group": "bosses",
+   "file_1x": "assets/rs/bosses/reliquary.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 3,
+   "frame_order": [
+    "idle",
+    "walk_slam",
+    "enraged_telegraph"
+   ]
+  },
+  {
+   "id": "vault",
+   "group": "bosses",
+   "file_1x": "assets/rs/bosses/vault.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 3,
+   "frame_order": [
+    "idle",
+    "walk_slam",
+    "enraged_telegraph"
+   ]
+  },
+  {
+   "id": "crypt_hazard",
+   "group": "hazards",
+   "file_1x": "assets/rs/props/crypt_hazard.png",
+   "frame_size": {
+    "w": 40,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "belfry_hazard",
+   "group": "hazards",
+   "file_1x": "assets/rs/props/belfry_hazard.png",
+   "frame_size": {
+    "w": 40,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "ossuary_hazard",
+   "group": "hazards",
+   "file_1x": "assets/rs/props/ossuary_hazard.png",
+   "frame_size": {
+    "w": 40,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "nave_hazard",
+   "group": "hazards",
+   "file_1x": "assets/rs/props/nave_hazard.png",
+   "frame_size": {
+    "w": 40,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "reliquary_hazard",
+   "group": "hazards",
+   "file_1x": "assets/rs/props/reliquary_hazard.png",
+   "frame_size": {
+    "w": 40,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "vault_hazard",
+   "group": "hazards",
+   "file_1x": "assets/rs/props/vault_hazard.png",
+   "frame_size": {
+    "w": 40,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "crypt_decor",
+   "group": "decor",
+   "file_1x": "assets/rs/props/crypt_decor.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "belfry_decor",
+   "group": "decor",
+   "file_1x": "assets/rs/props/belfry_decor.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "ossuary_decor",
+   "group": "decor",
+   "file_1x": "assets/rs/props/ossuary_decor.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "nave_decor",
+   "group": "decor",
+   "file_1x": "assets/rs/props/nave_decor.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "reliquary_decor",
+   "group": "decor",
+   "file_1x": "assets/rs/props/reliquary_decor.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "vault_decor",
+   "group": "decor",
+   "file_1x": "assets/rs/props/vault_decor.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "sigil",
+   "group": "pickups",
+   "file_1x": "assets/rs/props/sigil.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "aoe_light",
+   "group": "aoe_vfx",
+   "file_1x": "assets/rs/vfx/aoe_light.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 5
+  },
+  {
+   "id": "aoe_fire",
+   "group": "aoe_vfx",
+   "file_1x": "assets/rs/vfx/aoe_fire.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 5
+  },
+  {
+   "id": "aoe_dark",
+   "group": "aoe_vfx",
+   "file_1x": "assets/rs/vfx/aoe_dark.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 5
+  },
+  {
+   "id": "aoe_tree",
+   "group": "aoe_vfx",
+   "file_1x": "assets/rs/vfx/aoe_tree.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 5
+  },
+  {
+   "id": "aoe_rock",
+   "group": "aoe_vfx",
+   "file_1x": "assets/rs/vfx/aoe_rock.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 5
+  },
+  {
+   "id": "stun_zone",
+   "group": "stun_vfx",
+   "file_1x": "assets/rs/vfx/stun_zone.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 2
+  },
+  {
+   "id": "stun_stars",
+   "group": "stun_vfx",
+   "file_1x": "assets/rs/vfx/stun_stars.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 4
+  },
+  {
+   "id": "stone_panel",
+   "group": "ui_panels",
+   "file_1x": "assets/rs/ui/stone_panel.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 1,
+   "nine_slice": {
+    "l": 16,
+    "r": 16,
+    "t": 16,
+    "b": 16
+   }
+  },
+  {
+   "id": "ornate_modal",
+   "group": "ui_panels",
+   "file_1x": "assets/rs/ui/ornate_modal.png",
+   "frame_size": {
+    "w": 48,
+    "h": 48
+   },
+   "frames": 1,
+   "nine_slice": {
+    "l": 16,
+    "r": 16,
+    "t": 16,
+    "b": 16
+   }
+  },
+  {
+   "id": "brass_btn",
+   "group": "ui_buttons",
+   "file_1x": "assets/rs/ui/brass_btn.png",
+   "frame_size": {
+    "w": 64,
+    "h": 24
+   },
+   "frames": 2,
+   "frame_order": [
+    "normal",
+    "pressed"
+   ],
+   "nine_slice": {
+    "l": 16,
+    "r": 16,
+    "t": 8,
+    "b": 8
+   }
+  },
+  {
+   "id": "cta_primary",
+   "group": "ui_buttons",
+   "file_1x": "assets/rs/ui/cta_primary.png",
+   "frame_size": {
+    "w": 64,
+    "h": 24
+   },
+   "frames": 2,
+   "frame_order": [
+    "normal",
+    "pressed"
+   ],
+   "nine_slice": {
+    "l": 16,
+    "r": 16,
+    "t": 8,
+    "b": 8
+   }
+  },
+  {
+   "id": "tab_active",
+   "group": "ui_buttons",
+   "file_1x": "assets/rs/ui/tab_active.png",
+   "frame_size": {
+    "w": 64,
+    "h": 24
+   },
+   "frames": 1,
+   "nine_slice": {
+    "l": 10,
+    "r": 10,
+    "t": 8,
+    "b": 4
+   }
+  },
+  {
+   "id": "tab_inactive",
+   "group": "ui_buttons",
+   "file_1x": "assets/rs/ui/tab_inactive.png",
+   "frame_size": {
+    "w": 64,
+    "h": 24
+   },
+   "frames": 1,
+   "nine_slice": {
+    "l": 10,
+    "r": 10,
+    "t": 8,
+    "b": 4
+   }
+  },
+  {
+   "id": "banner",
+   "group": "ui_banners",
+   "file_1x": "assets/rs/ui/banner.png",
+   "frame_size": {
+    "w": 128,
+    "h": 40
+   },
+   "frames": 1
+  },
+  {
+   "id": "plaque_landmark",
+   "group": "ui_banners",
+   "file_1x": "assets/rs/ui/plaque_landmark.png",
+   "frame_size": {
+    "w": 112,
+    "h": 28
+   },
+   "frames": 1
+  },
+  {
+   "id": "boss_bar_frame",
+   "group": "ui_banners",
+   "file_1x": "assets/rs/ui/boss_bar_frame.png",
+   "frame_size": {
+    "w": 192,
+    "h": 44
+   },
+   "frames": 1,
+   "hp_slot": {
+    "x": 32,
+    "y": 26,
+    "w": 128,
+    "h": 10
+   }
+  },
+  {
+   "id": "torch",
+   "group": "ui_anim",
+   "file_1x": "assets/rs/ui/torch.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 4
+  },
+  {
+   "id": "brazier",
+   "group": "ui_anim",
+   "file_1x": "assets/rs/ui/brazier.png",
+   "frame_size": {
+    "w": 40,
+    "h": 40
+   },
+   "frames": 4
+  },
+  {
+   "id": "loading_castle",
+   "group": "ui_anim",
+   "file_1x": "assets/rs/ui/loading_castle.png",
+   "frame_size": {
+    "w": 128,
+    "h": 96
+   },
+   "frames": 4
+  },
+  {
+   "id": "icon_shop_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_shop_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_shop_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_shop_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_blacksmith_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_blacksmith_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_blacksmith_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_blacksmith_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_king_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_king_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_king_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_king_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_settings_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_settings_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_settings_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_settings_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_hoard_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_hoard_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_hoard_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_hoard_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_bestiary_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_bestiary_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "icon_bestiary_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/icon_bestiary_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_light_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_light_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_light_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_light_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_fire_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_fire_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_fire_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_fire_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_dark_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_dark_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_dark_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_dark_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_tree_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_tree_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_tree_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_tree_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_rock_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_rock_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "seal_rock_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/seal_rock_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_sword_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_sword_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_sword_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_sword_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_crossbow_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_crossbow_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_crossbow_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_crossbow_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_chalice_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_chalice_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_chalice_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_chalice_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_grimoire_16",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_grimoire_16.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "crest_grimoire_24",
+   "group": "ui_icons",
+   "file_1x": "assets/rs/ui/icons/crest_grimoire_24.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1
+  },
+  {
+   "id": "king_1_obsidian_monarch",
+   "group": "king_portraits",
+   "file_1x": "assets/rs/ui/kings/king_1_obsidian_monarch.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 1
+  },
+  {
+   "id": "king_2_pale_regent",
+   "group": "king_portraits",
+   "file_1x": "assets/rs/ui/kings/king_2_pale_regent.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 1
+  },
+  {
+   "id": "king_3_iron_tyrant",
+   "group": "king_portraits",
+   "file_1x": "assets/rs/ui/kings/king_3_iron_tyrant.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 1
+  },
+  {
+   "id": "king_4_gilded_lich",
+   "group": "king_portraits",
+   "file_1x": "assets/rs/ui/kings/king_4_gilded_lich.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_obsidian_crown",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_obsidian_crown.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_blood_signet",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_blood_signet.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_guild_scepter",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_guild_scepter.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_war_mantle",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_war_mantle.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_chalice_greed",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_chalice_greed.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_executioner_seal",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_executioner_seal.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_gilded_gauntlet",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_gilded_gauntlet.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_bone_orb",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_bone_orb.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_siege_medal",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_siege_medal.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "acc_hoard_key",
+   "group": "king_accessories",
+   "file_1x": "assets/rs/ui/kings/acc_hoard_key.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1
+  },
+  {
+   "id": "room_shop",
+   "group": "room_backdrops",
+   "file_1x": "assets/rs/ui/rooms/room_shop.png",
+   "frame_size": {
+    "w": 400,
+    "h": 225
+   },
+   "frames": 1
+  },
+  {
+   "id": "room_forge",
+   "group": "room_backdrops",
+   "file_1x": "assets/rs/ui/rooms/room_forge.png",
+   "frame_size": {
+    "w": 400,
+    "h": 225
+   },
+   "frames": 1
+  },
+  {
+   "id": "room_throne",
+   "group": "room_backdrops",
+   "file_1x": "assets/rs/ui/rooms/room_throne.png",
+   "frame_size": {
+    "w": 400,
+    "h": 225
+   },
+   "frames": 1
+  }
+ ]
+}

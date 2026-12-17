@@ -1,0 +1,9 @@
+{
+  "appId": "com.ikhsanfadilah.roguesidian",
+  "appName": "Roguesidian",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#07040a",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

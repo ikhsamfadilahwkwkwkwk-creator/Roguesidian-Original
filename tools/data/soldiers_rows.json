@@ -1,0 +1,2102 @@
+[
+ {
+  "row": 0,
+  "rarity": "common",
+  "element": "light",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 1,
+  "body": 1
+ },
+ {
+  "row": 1,
+  "rarity": "common",
+  "element": "light",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 4,
+  "body": 4
+ },
+ {
+  "row": 2,
+  "rarity": "common",
+  "element": "light",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 2,
+  "body": 5
+ },
+ {
+  "row": 3,
+  "rarity": "common",
+  "element": "light",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 3,
+  "body": 3
+ },
+ {
+  "row": 4,
+  "rarity": "common",
+  "element": "light",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 8,
+  "body": 0
+ },
+ {
+  "row": 5,
+  "rarity": "common",
+  "element": "light",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 0,
+  "body": 2
+ },
+ {
+  "row": 6,
+  "rarity": "common",
+  "element": "light",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 9,
+  "body": 3
+ },
+ {
+  "row": 7,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 4,
+  "body": 1
+ },
+ {
+  "row": 8,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 2,
+  "body": 4
+ },
+ {
+  "row": 9,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 10,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 8,
+  "body": 0
+ },
+ {
+  "row": 11,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 12,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 9,
+  "body": 3
+ },
+ {
+  "row": 13,
+  "rarity": "common",
+  "element": "fire",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 14,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 2,
+  "body": 1
+ },
+ {
+  "row": 15,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 7,
+  "body": 4
+ },
+ {
+  "row": 16,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 17,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 18,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 1,
+  "body": 3
+ },
+ {
+  "row": 19,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 20,
+  "rarity": "common",
+  "element": "dark",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 6,
+  "body": 2
+ },
+ {
+  "row": 21,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 7,
+  "body": 1
+ },
+ {
+  "row": 22,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 3,
+  "body": 4
+ },
+ {
+  "row": 23,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 24,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 1,
+  "body": 3
+ },
+ {
+  "row": 25,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 26,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 6,
+  "body": 2
+ },
+ {
+  "row": 27,
+  "rarity": "common",
+  "element": "tree",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 28,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 3,
+  "body": 1
+ },
+ {
+  "row": 29,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 1,
+  "body": 4
+ },
+ {
+  "row": 30,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 4,
+  "body": 5
+ },
+ {
+  "row": 31,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 32,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 33,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 34,
+  "rarity": "common",
+  "element": "rock",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 35,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 36,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 1,
+  "body": 1
+ },
+ {
+  "row": 37,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 4,
+  "body": 4
+ },
+ {
+  "row": 38,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 39,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 40,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 9,
+  "body": 3
+ },
+ {
+  "row": 41,
+  "rarity": "uncommon",
+  "element": "light",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 42,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 43,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 4,
+  "body": 1
+ },
+ {
+  "row": 44,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 2,
+  "body": 4
+ },
+ {
+  "row": 45,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 46,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 8,
+  "body": 3
+ },
+ {
+  "row": 47,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 48,
+  "rarity": "uncommon",
+  "element": "fire",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 6,
+  "body": 2
+ },
+ {
+  "row": 49,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 4,
+  "body": 0
+ },
+ {
+  "row": 50,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 2,
+  "body": 1
+ },
+ {
+  "row": 51,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 7,
+  "body": 4
+ },
+ {
+  "row": 52,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 8,
+  "body": 3
+ },
+ {
+  "row": 53,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 54,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 6,
+  "body": 2
+ },
+ {
+  "row": 55,
+  "rarity": "uncommon",
+  "element": "dark",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 56,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 57,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 7,
+  "body": 1
+ },
+ {
+  "row": 58,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 3,
+  "body": 4
+ },
+ {
+  "row": 59,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 60,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 61,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 62,
+  "rarity": "uncommon",
+  "element": "tree",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 63,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 64,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 3,
+  "body": 1
+ },
+ {
+  "row": 65,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 1,
+  "body": 4
+ },
+ {
+  "row": 66,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 67,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 68,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 69,
+  "rarity": "uncommon",
+  "element": "rock",
+  "unit": 6,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 2,
+  "body": 2
+ },
+ {
+  "row": 70,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 71,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 72,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 1,
+  "body": 1
+ },
+ {
+  "row": 73,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 74,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 75,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 76,
+  "rarity": "rare",
+  "element": "light",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_wood",
+  "head": 5,
+  "body": 0
+ },
+ {
+  "row": 77,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 78,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 79,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 4,
+  "body": 1
+ },
+ {
+  "row": 80,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 81,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 82,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 6,
+  "body": 2
+ },
+ {
+  "row": 83,
+  "rarity": "rare",
+  "element": "fire",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "grimoire",
+  "head": 7,
+  "body": 2
+ },
+ {
+  "row": 84,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 85,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 4,
+  "body": 0
+ },
+ {
+  "row": 86,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 2,
+  "body": 1
+ },
+ {
+  "row": 87,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 88,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 8,
+  "body": 5
+ },
+ {
+  "row": 89,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 90,
+  "rarity": "rare",
+  "element": "dark",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_cres",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 91,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 4,
+  "body": 5
+ },
+ {
+  "row": 92,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 93,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 7,
+  "body": 1
+ },
+ {
+  "row": 94,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 8,
+  "body": 5
+ },
+ {
+  "row": 95,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 7,
+  "body": 3
+ },
+ {
+  "row": 96,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 97,
+  "rarity": "rare",
+  "element": "tree",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_orb",
+  "head": 6,
+  "body": 0
+ },
+ {
+  "row": 98,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 2,
+  "body": 5
+ },
+ {
+  "row": 99,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 100,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 3,
+  "body": 1
+ },
+ {
+  "row": 101,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 7,
+  "body": 3
+ },
+ {
+  "row": 102,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 103,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 2,
+  "body": 2
+ },
+ {
+  "row": 104,
+  "rarity": "rare",
+  "element": "rock",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_skull",
+  "head": 5,
+  "body": 2
+ },
+ {
+  "row": 105,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 2,
+  "body": 4
+ },
+ {
+  "row": 106,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 107,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 108,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 7,
+  "body": 3
+ },
+ {
+  "row": 109,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 110,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 6,
+  "body": 2
+ },
+ {
+  "row": 111,
+  "rarity": "epic",
+  "element": "light",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_cres",
+  "head": 7,
+  "body": 2
+ },
+ {
+  "row": 112,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 7,
+  "body": 4
+ },
+ {
+  "row": 113,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 114,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 115,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 116,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 0,
+  "body": 5
+ },
+ {
+  "row": 117,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 118,
+  "rarity": "epic",
+  "element": "fire",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_orb",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 119,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 3,
+  "body": 4
+ },
+ {
+  "row": 120,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 121,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 4,
+  "body": 0
+ },
+ {
+  "row": 122,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 0,
+  "body": 5
+ },
+ {
+  "row": 123,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 3,
+  "body": 3
+ },
+ {
+  "row": 124,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 125,
+  "rarity": "epic",
+  "element": "dark",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_skull",
+  "head": 6,
+  "body": 0
+ },
+ {
+  "row": 126,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 1,
+  "body": 4
+ },
+ {
+  "row": 127,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 4,
+  "body": 5
+ },
+ {
+  "row": 128,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 129,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 3,
+  "body": 3
+ },
+ {
+  "row": 130,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 8,
+  "body": 0
+ },
+ {
+  "row": 131,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 2,
+  "body": 2
+ },
+ {
+  "row": 132,
+  "rarity": "epic",
+  "element": "tree",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_cryst",
+  "head": 5,
+  "body": 2
+ },
+ {
+  "row": 133,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 4,
+  "body": 4
+ },
+ {
+  "row": 134,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 2,
+  "body": 5
+ },
+ {
+  "row": 135,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 136,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 8,
+  "body": 0
+ },
+ {
+  "row": 137,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 138,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 6,
+  "body": 3
+ },
+ {
+  "row": 139,
+  "rarity": "epic",
+  "element": "rock",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_wood",
+  "head": 7,
+  "body": 3
+ },
+ {
+  "row": 140,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 4,
+  "body": 1
+ },
+ {
+  "row": 141,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 2,
+  "body": 4
+ },
+ {
+  "row": 142,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 143,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 8,
+  "body": 0
+ },
+ {
+  "row": 144,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 145,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 146,
+  "rarity": "legendary",
+  "element": "light",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_skull",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 147,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 2,
+  "body": 1
+ },
+ {
+  "row": 148,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 7,
+  "body": 4
+ },
+ {
+  "row": 149,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 150,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 7,
+  "body": 5
+ },
+ {
+  "row": 151,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 1,
+  "body": 3
+ },
+ {
+  "row": 152,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 153,
+  "rarity": "legendary",
+  "element": "fire",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_cryst",
+  "head": 6,
+  "body": 0
+ },
+ {
+  "row": 154,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 7,
+  "body": 1
+ },
+ {
+  "row": 155,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 3,
+  "body": 4
+ },
+ {
+  "row": 156,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 157,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 1,
+  "body": 3
+ },
+ {
+  "row": 158,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 159,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 2,
+  "body": 2
+ },
+ {
+  "row": 160,
+  "rarity": "legendary",
+  "element": "dark",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_wood",
+  "head": 5,
+  "body": 2
+ },
+ {
+  "row": 161,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 3,
+  "body": 1
+ },
+ {
+  "row": 162,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 1,
+  "body": 4
+ },
+ {
+  "row": 163,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 4,
+  "body": 5
+ },
+ {
+  "row": 164,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 165,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 166,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 6,
+  "body": 3
+ },
+ {
+  "row": 167,
+  "rarity": "legendary",
+  "element": "tree",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "grimoire",
+  "head": 7,
+  "body": 3
+ },
+ {
+  "row": 168,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 1,
+  "body": 1
+ },
+ {
+  "row": 169,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 4,
+  "body": 4
+ },
+ {
+  "row": 170,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 2,
+  "body": 5
+ },
+ {
+  "row": 171,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 172,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 8,
+  "body": 3
+ },
+ {
+  "row": 173,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 174,
+  "rarity": "legendary",
+  "element": "rock",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_cres",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 175,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "halberd",
+  "head": 1,
+  "body": 0
+ },
+ {
+  "row": 176,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 4,
+  "body": 1
+ },
+ {
+  "row": 177,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 2,
+  "body": 4
+ },
+ {
+  "row": 178,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 3,
+  "body": 5
+ },
+ {
+  "row": 179,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 8,
+  "body": 3
+ },
+ {
+  "row": 180,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 9,
+  "body": 0
+ },
+ {
+  "row": 181,
+  "rarity": "mythical",
+  "element": "light",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_wood",
+  "head": 6,
+  "body": 0
+ },
+ {
+  "row": 182,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "mace",
+  "head": 4,
+  "body": 0
+ },
+ {
+  "row": 183,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 2,
+  "body": 1
+ },
+ {
+  "row": 184,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 7,
+  "body": 4
+ },
+ {
+  "row": 185,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "longbow",
+  "head": 8,
+  "body": 3
+ },
+ {
+  "row": 186,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 187,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 2,
+  "body": 2
+ },
+ {
+  "row": 188,
+  "rarity": "mythical",
+  "element": "fire",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "grimoire",
+  "head": 5,
+  "body": 2
+ },
+ {
+  "row": 189,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "spear",
+  "head": 2,
+  "body": 0
+ },
+ {
+  "row": 190,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 7,
+  "body": 1
+ },
+ {
+  "row": 191,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 3,
+  "body": 4
+ },
+ {
+  "row": 192,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "handxbow",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 193,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 194,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "chalice",
+  "head": 6,
+  "body": 3
+ },
+ {
+  "row": 195,
+  "rarity": "mythical",
+  "element": "dark",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_cres",
+  "head": 7,
+  "body": 3
+ },
+ {
+  "row": 196,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "sword",
+  "head": 7,
+  "body": 0
+ },
+ {
+  "row": 197,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 3,
+  "body": 1
+ },
+ {
+  "row": 198,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 1,
+  "body": 4
+ },
+ {
+  "row": 199,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "heavyxbow",
+  "head": 1,
+  "body": 5
+ },
+ {
+  "row": 200,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 201,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "lantern",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 202,
+  "rarity": "mythical",
+  "element": "tree",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_orb",
+  "head": 0,
+  "body": 0
+ },
+ {
+  "row": 203,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 0,
+  "cls": "melee",
+  "weapon": "axe",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 204,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 1,
+  "cls": "melee",
+  "weapon": "greatsw",
+  "head": 1,
+  "body": 1
+ },
+ {
+  "row": 205,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 2,
+  "cls": "melee",
+  "weapon": "hammer",
+  "head": 4,
+  "body": 4
+ },
+ {
+  "row": 206,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 3,
+  "cls": "ranged",
+  "weapon": "shortbow",
+  "head": 0,
+  "body": 3
+ },
+ {
+  "row": 207,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 4,
+  "cls": "ranged",
+  "weapon": "crossbow",
+  "head": 3,
+  "body": 0
+ },
+ {
+  "row": 208,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 5,
+  "cls": "healer",
+  "weapon": "censer",
+  "head": 9,
+  "body": 2
+ },
+ {
+  "row": 209,
+  "rarity": "mythical",
+  "element": "rock",
+  "unit": 6,
+  "cls": "mage",
+  "weapon": "staff_skull",
+  "head": 6,
+  "body": 2
+ }
+]

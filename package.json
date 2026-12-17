@@ -1,0 +1,23 @@
+{
+  "name": "roguesidian-app",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Roguesidian - obsidian siege roguelite: 210 soldiers, 6 cursed maps, illustrated hub rooms, a King in the throne room (offline-first, Capacitor Android).",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "assets": "node tools/gen_roster.js && node tools/gen_assetlist.js && python3 tools/slice_ui.py",
+    "prepare:www": "node tools/prepare-www.js",
+    "patch:android": "node tools/patch-android.js",
+    "sim": "node tools/sim.js 5 0",
+    "stress": "node tools/stress.js",
+    "verify": "python3 tools/verify.py",
+    "sync": "node tools/prepare-www.js && npx cap sync android && node tools/patch-android.js",
+    "logic": "node tools/logic.js",
+    "verify:ui": "python3 tools/verify_ui.py"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}

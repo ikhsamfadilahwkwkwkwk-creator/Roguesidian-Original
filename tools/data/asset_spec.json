@@ -1,0 +1,24 @@
+{
+ "expected_counts": {
+  "soldiers_sheet": 1,
+  "castles": 3,
+  "enemies_normal": 12,
+  "enemies_elite": 12,
+  "corpses": 6,
+  "enemies_special": 2,
+  "bosses": 6,
+  "hazards": 6,
+  "decor": 6,
+  "pickups": 1,
+  "aoe_vfx": 5,
+  "stun_vfx": 2,
+  "ui_panels": 2,
+  "ui_buttons": 4,
+  "ui_banners": 3,
+  "ui_anim": 3,
+  "ui_icons": 30,
+  "king_portraits": 4,
+  "king_accessories": 10,
+  "room_backdrops": 3
+ }
+}
