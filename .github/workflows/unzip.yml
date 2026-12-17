@@ -1,0 +1,93 @@
+name: Unzip Repo Archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      zip_file:
+        description: "Nama file ZIP yang akan diekstrak"
+        required: false
+        default: "roguesidian-repo.zip"
+  push:
+    branches:
+      - main
+    paths:
+      - "roguesidian-repo.zip"
+      - "**.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Resolve target ZIP file
+        id: target
+        shell: bash
+        run: |
+          TARGET_ZIP="${{ github.event.inputs.zip_file }}"
+          if [ -z "$TARGET_ZIP" ]; then
+            if [ -f "roguesidian-repo.zip" ]; then
+              TARGET_ZIP="roguesidian-repo.zip"
+            else
+              for candidate in *.zip; do
+                if [ -f "$candidate" ]; then
+                  TARGET_ZIP="$candidate"
+                  break
+                fi
+              done
+            fi
+          fi
+
+          if [ -z "$TARGET_ZIP" ] \vert{}\vert{} [ ! -f "$TARGET_ZIP" ]; then
+            echo "File ZIP tidak ditemukan: \"$TARGET_ZIP\""
+            exit 1
+          fi
+
+          echo "zip_path=$TARGET_ZIP" >> "$GITHUB_OUTPUT"
+          echo "Target ZIP: \"$TARGET_ZIP\""
+
+      - name: Extract ZIP archive
+        shell: bash
+        run: |
+          TARGET_ZIP="${{ steps.target.outputs.zip_path }}"
+          TMP_DIR="$(mktemp -d)"
+
+          unzip -o "$TARGET_ZIP" -d "$TMP_DIR" -x ".github/workflows/*"
+
+          # Unwrap jika semua isi terbungkus dalam satu folder root
+          mapfile -t TOP_ITEMS < <(find "$TMP_DIR" -mindepth 1 -maxdepth 1)
+          if [ "${#TOP_ITEMS[@]}" -eq 1 ] && [ -d "${TOP_ITEMS[0]}" ]; then
+            SRC_DIR="${TOP_ITEMS[0]}"
+          else
+            SRC_DIR="$TMP_DIR"
+          fi
+
+          cp -a "$SRC_DIR"/. .
+          rm -rf "$TMP_DIR"
+
+          # Hapus file ZIP yang sudah diekstrak
+          rm -f "$TARGET_ZIP"
+
+          # Pastikan tidak menimpa workflow yang sedang berjalan
+          echo "Ekstraksi selesai."
+
+      - name: Commit and push extracted files
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan untuk di-commit."
+          else
+            git commit -m "Extract ${{ steps.target.outputs.zip_path }}"
+            git push origin main
+          fi
